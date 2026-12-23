@@ -499,7 +499,7 @@ nav a.current {
 .cv-skills p {
   margin: 0;
 }
-.cv-skills strong {
+.cv-skills p strong:first-child {
   display: block;
 }
 
