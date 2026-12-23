@@ -476,6 +476,15 @@ nav a.current {
 .cv-section {
   margin: 35px 0;
 }
+.cv-section > h2 {
+  margin-bottom: 18px;
+}
+.cv-section .cv-job:first-of-type {
+  margin-top: 0;
+}
+.cv-section .cv-job:first-of-type .cv-job-heading {
+  margin-top: 0;
+}
 .cv-job {
   margin: 25px 0;
 }
